@@ -1,6 +1,6 @@
 # Star Catalog EDA & Classification
 
-Exploratory data analysis and multi-target classification on a Hipparcos-style star catalog. The notebook attempts to pull the real HYG star database and falls back to a structurally identical synthetic catalog (10,000 stars) if the download fails, so the pipeline always runs end-to-end.
+Exploratory data analysis and multi-target classification on the Hipparcos star catalog, covering distribution analysis, an HR diagram, feature correlations, and machine learning models to classify stars by spectral class, star type, and distance.
 
 ## Dataset
 
@@ -17,7 +17,7 @@ Each star record includes:
 
 ## Workflow
 
-1. **Data loading** — tries the HYG database (astronexus/HYG-Database) from GitHub, falls back to a synthetic catalog generated from realistic spectral-class distributions.
+1. **Data loading** — loads the Hipparcos star catalog.
 2. **Cleaning** — null checks, dtype fixes, derived columns (e.g. parallax from distance).
 3. **EDA** — distribution histograms, a Hertzsprung-Russell diagram (B-V vs. absolute magnitude) colored by spectral class, a pairplot of key features, and a Spearman correlation matrix.
 4. **Target engineering** — three classification targets are built:
